@@ -1,3 +1,27 @@
+/* Font family bestämmer typsnitt*/
+
+/*
+margin skappar mellanrum
+background-color byter bakgrundsfärg
+width besämer hur bred den är horizontelt
+height bestämmer höjden, vertikalt
+padding top lägger till mellanrum till den övre delen
+color ändrar färg på texten
+font size ändrar storleken på texten, fonten
+textdecoration: none tar bart decorativa saker från text
+padding generelt lägger till mellanrum
+cursor ändrar hur muspekaren ser ut när man hoverar över något
+postion relative hjälper till så att jag kan flytta elementen up, ner och till sidorna
+text indent används för att lägga till indrag framför texten
+letter spacing används för att öka eller minska mellanrum mellan bokstäver, tecken
+border color ändrar färg på elementets kantlinje
+border radius används för att runda kanter
+border style solid gör en heldragen linje runt ett element
+
+
+*/
+
+/*body är hela webbsidan */
 body{
   font-family: monospace;
   background-color: white;
@@ -7,6 +31,7 @@ body{
   margin: 0px;
 }
 
+/*Dehär är själva quizrutan */
 .quiz{
     padding-left: 100px;
     padding-top: 30px;
@@ -20,12 +45,14 @@ body{
     border-radius: 2%;
 }
 
+/* Dehär är textrutan där man skriver in namn*/
 input{
     position: relative;
     left:0px;
     cursor:pointer;
 }
 
+/* Detta är alla knappar*/
 button{
     position: relative;
     left:200px;
@@ -34,6 +61,7 @@ button{
     cursor:pointer;
 }
 
+/*Detta är utseende på bilderna  */
 .question-image {
     max-width: 80%;
     align-items: center;
@@ -41,6 +69,7 @@ button{
     left: 0px;
 }
 
+/* Detta är för svarsalternativen*/
 .options{
     position: relative;
     left:-200px;
@@ -48,9 +77,11 @@ button{
  }
 
 
+ /*Detta är när muspekaren är över länkar */
 .options a:hover {
     background-color: rgb(255, 0, 0);}
 
+    /* Dehär bestämmer resultattexten*/
 .results{
     position: relative;
     left: 200px;
@@ -58,9 +89,3 @@ button{
     font-size: 20px;
 }
 
-.Leaderboard{
-    position: relative;
-    left: 200px;
-    color: white;
-    font-size: 20px;
-}

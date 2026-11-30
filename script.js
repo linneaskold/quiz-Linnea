@@ -1,5 +1,7 @@
 //Här under är datan till quizet, alla frågor, alternativ och rätt svar.
 
+//Jag försökte få till så att leaderboard skulle visas och en play again men viste inte hur så det funkar inte.
+
 const quizData = [
     {
         question: "What is the most recent re game that was released?",
