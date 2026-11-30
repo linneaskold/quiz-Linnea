@@ -1,30 +1,45 @@
 <!DOCTYPE html>
 <html lang="en">
+<!--Innehållet på språket är engelska -->
 <head>
+   <!--I head finns metadata, alltså informationen om själva webbsidan-->
     <title>Quiz</title>
+<!--Namnet på hemsidan -->
     <meta charset="UTF-8">
+<!--Gör så att specialtecken kan användas-->
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <link rel="stylesheet" href="style.css">
     <script src="script.js" defer></script>
 </head>
 <body>
+   <!--Bpdyn innehåller allt som visas på sidan -->
     <div class="quiz">
+<!--Div class quiz innehåller hela quizet-->
         <h1>Resident evil quiz</h1>
+<!--Huvudrubriken -->
         <div id="start">
+        <!-- Här finns startsidan innan quizet börjar-->
             <div class="welcome">
                 <h2>Welcome to a quiz about resident evil!!</h2>
                 <p>Write your name in the box and klick start to play!</p>
+        <!--Underrubrik och text-->
             </div>
             <div class id="input">
                 <input type="text" id="player-name" placeholder="Write your name here">
+        <!--Skapar textfält att skriva in sitt namn-->
 
             </div>
             <button id ="startbutton" onclick="startQuiz()">start</button>
+        <!--Skapar startknappen, onclick gör att quizet startar-->
            
         </div>
         <div id = "quiz" style="display: none;"></div>
-        <div id="results"></div>
-        <div id="leaderboard" style="display: none;"></div>
+        <!--Här visas frågorna och svarsalterntiven -->
+        <!--Display none döljer quizet innan det startar -->
+        <div id="results" style="display: none"></div>
+        <!--Här ska resultatet visas, display none ska dölja resultatet -->
+        <div id="Leaderboard" style="display: none;"></div>
+        <!--Leaderboard ska top 5 spelare visas, display none döljer leaderboarden -->
 
     </div>
 </body>

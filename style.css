@@ -47,5 +47,20 @@ button{
     cursor:pointer;
  }
 
+
 .options a:hover {
     background-color: rgb(255, 0, 0);}
+
+.results{
+    position: relative;
+    left: 200px;
+    color: white;
+    font-size: 20px;
+}
+
+.Leaderboard{
+    position: relative;
+    left: 200px;
+    color: white;
+    font-size: 20px;
+}
